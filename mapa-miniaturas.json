@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-18T12:14:48.904Z",
+ "gerado": "2026-11-21T16:50:06.211Z",
  "largura": 640,
  "qualidade": 80,
  "miniaturas": {
@@ -2586,12 +2586,12 @@
     "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!s19a88ccb292946c5a1306ea387ec92b5": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep03-blackout-02118231.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!s3b3c5eeaf57041d0b54255681c2ba5e4": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep01-renascimento-parte-1-15890720.webp",
+   "kb": 18,
    "origem": {
-    "nome": "BDF - T01 - EP03 - Blackout.jpg",
-    "size": 35009,
+    "nome": "BDF - T01 - EP01 - Renascimento - Parte 1.jpg",
+    "size": 35454,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2604,30 +2604,12 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3b3c5eeaf57041d0b54255681c2ba5e4": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep01-renascimento-parte-1-15890720.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!s19a88ccb292946c5a1306ea387ec92b5": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep03-blackout-02118231.webp",
+   "kb": 17,
    "origem": {
-    "nome": "BDF - T01 - EP01 - Renascimento - Parte 1.jpg",
-    "size": 35454,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s8c4b1d5ece4640a58d196e25a62897b8": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep06-herois-0cf08d7b.webp",
-   "kb": 20,
-   "origem": {
-    "nome": "BDF - T01 - EP06 - Heróis.jpg",
-    "size": 43871,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s17a89b18386c49f2882abc428d18c5fa": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep05-derretimento-9f422853.webp",
-   "kb": 28,
-   "origem": {
-    "nome": "BDF - T01 - EP05 - Derretimento.jpg",
-    "size": 50116,
+    "nome": "BDF - T01 - EP03 - Blackout.jpg",
+    "size": 35009,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2640,21 +2622,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s96822760807a4adfb835089ad842870e": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep09-a-vantagem-02753d50.webp",
-   "kb": 9,
+  "2637080CF2FDD34B!s17a89b18386c49f2882abc428d18c5fa": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep05-derretimento-9f422853.webp",
+   "kb": 28,
    "origem": {
-    "nome": "BDF - T01 - EP09 - A Vantagem.jpg",
-    "size": 19812,
+    "nome": "BDF - T01 - EP05 - Derretimento.jpg",
+    "size": 50116,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3f41f3b278c74d7e9628bde40b9855b7": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep08-a-mao-do-homem-morto-a6e5ae0d.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!s8c4b1d5ece4640a58d196e25a62897b8": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep06-herois-0cf08d7b.webp",
+   "kb": 20,
    "origem": {
-    "nome": "BDF - T01 - EP08 - A Mão do Homem Morto.jpg",
-    "size": 33793,
+    "nome": "BDF - T01 - EP06 - Heróis.jpg",
+    "size": 43871,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2667,21 +2649,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sa736d88e776445179491c03e3b0e3e6c": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep12-um-toque-de-curare-bf153779.webp",
-   "kb": 12,
+  "2637080CF2FDD34B!s3f41f3b278c74d7e9628bde40b9855b7": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep08-a-mao-do-homem-morto-a6e5ae0d.webp",
+   "kb": 19,
    "origem": {
-    "nome": "BDF - T01 - EP12 - Um Toque de Curaré.jpg",
-    "size": 23325,
+    "nome": "BDF - T01 - EP08 - A Mão do Homem Morto.jpg",
+    "size": 33793,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s1ebbdeb6dbf64096a7d2d7794352c3f9": {
-   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep11-inque-que-desaparece-91a030a8.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!s96822760807a4adfb835089ad842870e": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep09-a-vantagem-02753d50.webp",
+   "kb": 9,
    "origem": {
-    "nome": "BDF - T01 - EP11 - Inque Que Desaparece.jpg",
-    "size": 35307,
+    "nome": "BDF - T01 - EP09 - A Vantagem.jpg",
+    "size": 19812,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2694,21 +2676,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s2f361a89eb61465f8cca830ff8f32e88": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep02-movendo-as-terras-6d8b4476.webp",
-   "kb": 11,
+  "2637080CF2FDD34B!s1ebbdeb6dbf64096a7d2d7794352c3f9": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep11-inque-que-desaparece-91a030a8.webp",
+   "kb": 18,
    "origem": {
-    "nome": "BDF - T02 - EP02 - Movendo as Terras.jpg",
-    "size": 19453,
+    "nome": "BDF - T01 - EP11 - Inque Que Desaparece.jpg",
+    "size": 35307,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s56d62e9b012344b4b0703ac7bedea57e": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep01-mutantes-fb17a5b0.webp",
-   "kb": 23,
+  "2637080CF2FDD34B!sa736d88e776445179491c03e3b0e3e6c": {
+   "arquivo": "episodios/batman-do-futuro-1-temporada/bdf-t01-ep12-um-toque-de-curare-bf153779.webp",
+   "kb": 12,
    "origem": {
-    "nome": "BDF - T02 - EP01 - Mutantes.jpg",
-    "size": 43284,
+    "nome": "BDF - T01 - EP12 - Um Toque de Curaré.jpg",
+    "size": 23325,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2721,21 +2703,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!scf73a5833f15463aacc4c01c905a0f06": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep05-proposito-oculto-d4af8412.webp",
-   "kb": 16,
+  "2637080CF2FDD34B!s56d62e9b012344b4b0703ac7bedea57e": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep01-mutantes-fb17a5b0.webp",
+   "kb": 23,
    "origem": {
-    "nome": "BDF - T02 - EP05 - Propósito Oculto.jpg",
-    "size": 30992,
+    "nome": "BDF - T02 - EP01 - Mutantes.jpg",
+    "size": 43284,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s8ea4d35f4461474aad7558198c7bf887": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep04-alma-perdida-839be498.webp",
-   "kb": 10,
+  "2637080CF2FDD34B!s2f361a89eb61465f8cca830ff8f32e88": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep02-movendo-as-terras-6d8b4476.webp",
+   "kb": 11,
    "origem": {
-    "nome": "BDF - T02 - EP04 - Alma Perdida.jpg",
-    "size": 20113,
+    "nome": "BDF - T02 - EP02 - Movendo as Terras.jpg",
+    "size": 19453,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2748,21 +2730,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s387e31f9ce7e422384b10eab27cf9214": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep08-ligado-na-realidade-virtual-e7a4e075.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!s8ea4d35f4461474aad7558198c7bf887": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep04-alma-perdida-839be498.webp",
+   "kb": 10,
    "origem": {
-    "nome": "BDF - T02 - EP08 - Ligado na Realidade Virtual.jpg",
-    "size": 37460,
+    "nome": "BDF - T02 - EP04 - Alma Perdida.jpg",
+    "size": 20113,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s55831967eb9249cc97352f91920a3a06": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep07-gato-escaldado-df9a550c.webp",
-   "kb": 9,
+  "2637080CF2FDD34B!scf73a5833f15463aacc4c01c905a0f06": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep05-proposito-oculto-d4af8412.webp",
+   "kb": 16,
    "origem": {
-    "nome": "BDF - T02 - EP07 - Gato Escaldado.jpg",
-    "size": 20457,
+    "nome": "BDF - T02 - EP05 - Propósito Oculto.jpg",
+    "size": 30992,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2775,21 +2757,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sd39837aaf9c94b2cb79664084d160ba3": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep11-fantasma-ad7cdf32.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!s55831967eb9249cc97352f91920a3a06": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep07-gato-escaldado-df9a550c.webp",
+   "kb": 9,
    "origem": {
-    "nome": "BDF - T02 - EP11 - Fantasma.jpg",
-    "size": 33353,
+    "nome": "BDF - T02 - EP07 - Gato Escaldado.jpg",
+    "size": 20457,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sbb119e74536547bc821b80ffd4aeb771": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep10-jogos-da-mente-8edd8018.webp",
-   "kb": 15,
+  "2637080CF2FDD34B!s387e31f9ce7e422384b10eab27cf9214": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep08-ligado-na-realidade-virtual-e7a4e075.webp",
+   "kb": 19,
    "origem": {
-    "nome": "BDF - T02 - EP10 - Jogos da Mente.jpg",
-    "size": 32968,
+    "nome": "BDF - T02 - EP08 - Ligado na Realidade Virtual.jpg",
+    "size": 37460,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2802,21 +2784,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5c57dc3ae1d548feb18c140c3821ca13": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep14-testemunha-7a2b9be9.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!sbb119e74536547bc821b80ffd4aeb771": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep10-jogos-da-mente-8edd8018.webp",
+   "kb": 15,
    "origem": {
-    "nome": "BDF - T02 - EP14 - Testemunha.jpg",
-    "size": 44204,
+    "nome": "BDF - T02 - EP10 - Jogos da Mente.jpg",
+    "size": 32968,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s95cdae68b68742b980e0cce250bea501": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep13-encontro-com-um-robo-6949fa61.webp",
+  "2637080CF2FDD34B!sd39837aaf9c94b2cb79664084d160ba3": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep11-fantasma-ad7cdf32.webp",
    "kb": 17,
    "origem": {
-    "nome": "BDF - T02 - EP13 - Encontro Com um Robô.jpg",
-    "size": 32611,
+    "nome": "BDF - T02 - EP11 - Fantasma.jpg",
+    "size": 33353,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2829,21 +2811,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!se777f4bf138744158aa4e4fc58ba24f7": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep17-arsenal-394e5d71.webp",
-   "kb": 16,
+  "2637080CF2FDD34B!s95cdae68b68742b980e0cce250bea501": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep13-encontro-com-um-robo-6949fa61.webp",
+   "kb": 17,
    "origem": {
-    "nome": "BDF - T02 - EP17 - Arsenal.jpg",
-    "size": 30653,
+    "nome": "BDF - T02 - EP13 - Encontro Com um Robô.jpg",
+    "size": 32611,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!scba27492ad4548da8f908a26b850416f": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep16-o-ultimo-recurso-b85395ef.webp",
-   "kb": 14,
+  "2637080CF2FDD34B!s5c57dc3ae1d548feb18c140c3821ca13": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep14-testemunha-7a2b9be9.webp",
+   "kb": 18,
    "origem": {
-    "nome": "BDF - T02 - EP16 - O Último Recurso.jpg",
-    "size": 28271,
+    "nome": "BDF - T02 - EP14 - Testemunha.jpg",
+    "size": 44204,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2856,21 +2838,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s835f32d92306449dbfad6fb4528dc723": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep20-zeta-5430b232.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!scba27492ad4548da8f908a26b850416f": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep16-o-ultimo-recurso-b85395ef.webp",
+   "kb": 14,
    "origem": {
-    "nome": "BDF - T02 - EP20 - Zeta.jpg",
-    "size": 32736,
+    "nome": "BDF - T02 - EP16 - O Último Recurso.jpg",
+    "size": 28271,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s6580883dd0d34e3f8cda59fe923dc905": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep19-o-bebe-ovo-ee028ab4.webp",
-   "kb": 22,
+  "2637080CF2FDD34B!se777f4bf138744158aa4e4fc58ba24f7": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep17-arsenal-394e5d71.webp",
+   "kb": 16,
    "origem": {
-    "nome": "BDF - T02 - EP19 - O Bebê-Ovo.jpg",
-    "size": 42409,
+    "nome": "BDF - T02 - EP17 - Arsenal.jpg",
+    "size": 30653,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2883,21 +2865,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s6b805b96c8414af4a71cc78fb3c47290": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep23-sentinelas-do-ultimo-cosmos-0f9ce887.webp",
-   "kb": 12,
+  "2637080CF2FDD34B!s6580883dd0d34e3f8cda59fe923dc905": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep19-o-bebe-ovo-ee028ab4.webp",
+   "kb": 22,
    "origem": {
-    "nome": "BDF - T02 - EP23 - Sentinelas do Último Cosmos.jpg",
-    "size": 25578,
+    "nome": "BDF - T02 - EP19 - O Bebê-Ovo.jpg",
+    "size": 42409,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc7eb496deb6f49e78ea991d3110188cf": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep22-lua-de-abril-01df0028.webp",
+  "2637080CF2FDD34B!s835f32d92306449dbfad6fb4528dc723": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep20-zeta-5430b232.webp",
    "kb": 17,
    "origem": {
-    "nome": "BDF - T02 - EP22 - Lua de Abril.jpg",
-    "size": 36392,
+    "nome": "BDF - T02 - EP20 - Zeta.jpg",
+    "size": 32736,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2910,21 +2892,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3c3bf9598e63423d93a61474e7e5879a": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep26-ace-no-buraco-c0d34d90.webp",
-   "kb": 20,
+  "2637080CF2FDD34B!sc7eb496deb6f49e78ea991d3110188cf": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep22-lua-de-abril-01df0028.webp",
+   "kb": 17,
    "origem": {
-    "nome": "BDF - T02 - EP26 - Ace no Buraco.jpg",
-    "size": 40419,
+    "nome": "BDF - T02 - EP22 - Lua de Abril.jpg",
+    "size": 36392,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5d1b65339365454d9694de77d9f56102": {
-   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep25-cade-o-terry-f1fdadb3.webp",
-   "kb": 16,
+  "2637080CF2FDD34B!s6b805b96c8414af4a71cc78fb3c47290": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep23-sentinelas-do-ultimo-cosmos-0f9ce887.webp",
+   "kb": 12,
    "origem": {
-    "nome": "BDF - T02 - EP25 - Cadê o Terry.jpg",
-    "size": 32527,
+    "nome": "BDF - T02 - EP23 - Sentinelas do Último Cosmos.jpg",
+    "size": 25578,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2937,21 +2919,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sa8481f47c7914c2bb43dbc7fc761545e": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep03-a-filha-de-inque-1622609a.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s5d1b65339365454d9694de77d9f56102": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep25-cade-o-terry-f1fdadb3.webp",
+   "kb": 16,
    "origem": {
-    "nome": "BDF - T03 - EP03 - A Filha de Inque.jpg",
-    "size": 44825,
+    "nome": "BDF - T02 - EP25 - Cadê o Terry.jpg",
+    "size": 32527,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sd4fb6bba2fbc4fb8a6eeab99c79b6372": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep02-intocavel-73bcb8ed.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s3c3bf9598e63423d93a61474e7e5879a": {
+   "arquivo": "episodios/batman-do-futuro-2-temporada/bdf-t02-ep26-ace-no-buraco-c0d34d90.webp",
+   "kb": 20,
    "origem": {
-    "nome": "BDF - T03 - EP02 - Intocável.jpg",
-    "size": 44135,
+    "nome": "BDF - T02 - EP26 - Ace no Buraco.jpg",
+    "size": 40419,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2964,21 +2946,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5e91ab807cf14b219dce2d37947bb1af": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep06-nao-falem-mal-62154783.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!sd4fb6bba2fbc4fb8a6eeab99c79b6372": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep02-intocavel-73bcb8ed.webp",
+   "kb": 24,
    "origem": {
-    "nome": "BDF - T03 - EP06 - Não Falem Mal.jpg",
-    "size": 33411,
+    "nome": "BDF - T03 - EP02 - Intocável.jpg",
+    "size": 44135,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s7608d516a20c4cefa97862d7c29d4065": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep05-surgindo-do-passado-897d62d1.webp",
-   "kb": 21,
+  "2637080CF2FDD34B!sa8481f47c7914c2bb43dbc7fc761545e": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep03-a-filha-de-inque-1622609a.webp",
+   "kb": 24,
    "origem": {
-    "nome": "BDF - T03 - EP05 - Surgindo do Passado.jpg",
-    "size": 39064,
+    "nome": "BDF - T03 - EP03 - A Filha de Inque.jpg",
+    "size": 44825,
     "fonte": "onedrive-baixada"
    }
   },
@@ -2991,21 +2973,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sb7f1aa88ac5d4908bdd634e55c004100": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep09-traicao-b574cf35.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!s7608d516a20c4cefa97862d7c29d4065": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep05-surgindo-do-passado-897d62d1.webp",
+   "kb": 21,
    "origem": {
-    "nome": "BDF - T03 - EP09 - Traição.jpg",
-    "size": 33525,
+    "nome": "BDF - T03 - EP05 - Surgindo do Passado.jpg",
+    "size": 39064,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5c4518d4255948079a2d31bfb3da571d": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep08-o-chamado-parte-2-da58ac87.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s5e91ab807cf14b219dce2d37947bb1af": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep06-nao-falem-mal-62154783.webp",
+   "kb": 18,
    "origem": {
-    "nome": "BDF - T03 - EP08 - O Chamado - Parte 2.jpg",
-    "size": 43580,
+    "nome": "BDF - T03 - EP06 - Não Falem Mal.jpg",
+    "size": 33411,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3018,12 +3000,57 @@
     "fonte": "onedrive-baixada"
    }
   },
+  "2637080CF2FDD34B!s5c4518d4255948079a2d31bfb3da571d": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep08-o-chamado-parte-2-da58ac87.webp",
+   "kb": 24,
+   "origem": {
+    "nome": "BDF - T03 - EP08 - O Chamado - Parte 2.jpg",
+    "size": 43580,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!sb7f1aa88ac5d4908bdd634e55c004100": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep09-traicao-b574cf35.webp",
+   "kb": 19,
+   "origem": {
+    "nome": "BDF - T03 - EP09 - Traição.jpg",
+    "size": 33525,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!s09acd9d251de4920af759ab6b3941a6d": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep10-a-maldicao-do-kobra-parte-1-4afe0de8.webp",
+   "kb": 10,
+   "origem": {
+    "nome": "BDF - T03 - EP10 - A Maldição do Kobra - Parte 1.jpg",
+    "size": 21104,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!sebcc59690bf34fe69bd0b98f500a6b6d": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep11-a-maldicao-do-kobra-parte-2-7bbc5ad0.webp",
+   "kb": 22,
+   "origem": {
+    "nome": "BDF - T03 - EP11 - A Maldição do Kobra - Parte 2.jpg",
+    "size": 43387,
+    "fonte": "onedrive-baixada"
+   }
+  },
   "2637080CF2FDD34B!s8b8db15a75ba4354a2a22509f8f51d09": {
    "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep12-contagem-regressiva-b8d8e23a.webp",
    "kb": 22,
    "origem": {
     "nome": "BDF - T03 - EP12 - Contagem Regressiva.jpg",
     "size": 43229,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!s9603e971aca2459997163586cfa6fd28": {
+   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep13-desmascarado-f0589c6b.webp",
+   "kb": 22,
+   "origem": {
+    "nome": "BDF - T03 - EP13 - Desmascarado.jpg",
+    "size": 38216,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3729,21 +3756,12 @@
     "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!sebcc59690bf34fe69bd0b98f500a6b6d": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep11-a-maldicao-do-kobra-parte-2-7bbc5ad0.webp",
-   "kb": 22,
+  "2637080CF2FDD34B!s4200772a972e4ba6b76c9c9878ad04f7": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep01-origens-secretas-parte-1-8e4f6ec3.webp",
+   "kb": 28,
    "origem": {
-    "nome": "BDF - T03 - EP11 - A Maldição do Kobra - Parte 2.jpg",
-    "size": 43387,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s09acd9d251de4920af759ab6b3941a6d": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep10-a-maldicao-do-kobra-parte-1-4afe0de8.webp",
-   "kb": 10,
-   "origem": {
-    "nome": "BDF - T03 - EP10 - A Maldição do Kobra - Parte 1.jpg",
-    "size": 21104,
+    "nome": "LJ - T01 - EP01 - Origens Secretas - Parte 1.jpg",
+    "size": 66982,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3756,30 +3774,12 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s4200772a972e4ba6b76c9c9878ad04f7": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep01-origens-secretas-parte-1-8e4f6ec3.webp",
-   "kb": 28,
+  "2637080CF2FDD34B!s4cf0c38e126546a68d20969c6754fa6c": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep03-origens-secretas-parte-3-72668106.webp",
+   "kb": 19,
    "origem": {
-    "nome": "LJ - T01 - EP01 - Origens Secretas - Parte 1.jpg",
-    "size": 66982,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s9603e971aca2459997163586cfa6fd28": {
-   "arquivo": "episodios/batman-do-futuro-3-temporada/bdf-t03-ep13-desmascarado-f0589c6b.webp",
-   "kb": 22,
-   "origem": {
-    "nome": "BDF - T03 - EP13 - Desmascarado.jpg",
-    "size": 38216,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!sd81b8f4776534c1baed0487cb8f11fd1": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep05-na-noite-mais-escura-parte-2-49936562.webp",
-   "kb": 22,
-   "origem": {
-    "nome": "LJ - T01 - EP05 - Na Noite Mais Escura - Parte 2.jpg",
-    "size": 53998,
+    "nome": "LJ - T01 - EP03 - Origens Secretas - Parte 3.jpg",
+    "size": 47631,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3792,30 +3792,12 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s4cf0c38e126546a68d20969c6754fa6c": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep03-origens-secretas-parte-3-72668106.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!sd81b8f4776534c1baed0487cb8f11fd1": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep05-na-noite-mais-escura-parte-2-49936562.webp",
+   "kb": 22,
    "origem": {
-    "nome": "LJ - T01 - EP03 - Origens Secretas - Parte 3.jpg",
-    "size": 47631,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s30ce55f9f3e44f03a1f9d27c83cedaab": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep08-injustica-para-todos-parte-1-fdb4fd51.webp",
-   "kb": 11,
-   "origem": {
-    "nome": "LJ - T01 - EP08 - Injustiça para Todos - Parte 1.jpg",
-    "size": 29699,
-    "fonte": "onedrive-baixada"
-   }
-  },
-  "2637080CF2FDD34B!s567cb3f087174112b80d0c76f3882476": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep07-inimigo-submarino-parte-2-ab1d4861.webp",
-   "kb": 38,
-   "origem": {
-    "nome": "LJ - T01 - EP07 - Inimigo Submarino - Parte 2.jpg",
-    "size": 87342,
+    "nome": "LJ - T01 - EP05 - Na Noite Mais Escura - Parte 2.jpg",
+    "size": 53998,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3828,21 +3810,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s0fca94c4a00443d0a13f94cc3b6bb9f1": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep11-paraiso-perdido-parte-2-3d1e81cb.webp",
-   "kb": 23,
+  "2637080CF2FDD34B!s567cb3f087174112b80d0c76f3882476": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep07-inimigo-submarino-parte-2-ab1d4861.webp",
+   "kb": 38,
    "origem": {
-    "nome": "LJ - T01 - EP11 - Paraíso Perdido - Parte 2.jpg",
-    "size": 51005,
+    "nome": "LJ - T01 - EP07 - Inimigo Submarino - Parte 2.jpg",
+    "size": 87342,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sb0a6c98d210e433e9f26574c9b7816db": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep10-paraiso-perdido-parte-1-ba84f516.webp",
-   "kb": 14,
+  "2637080CF2FDD34B!s30ce55f9f3e44f03a1f9d27c83cedaab": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep08-injustica-para-todos-parte-1-fdb4fd51.webp",
+   "kb": 11,
    "origem": {
-    "nome": "LJ - T01 - EP10 - Paraíso Perdido - Parte 1.jpg",
-    "size": 37427,
+    "nome": "LJ - T01 - EP08 - Injustiça para Todos - Parte 1.jpg",
+    "size": 29699,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3855,21 +3837,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3dc1ccd876af4240bb154bd25b180361": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep14-corajosos-e-ousados-parte-1-6f69fb1a.webp",
-   "kb": 22,
+  "2637080CF2FDD34B!sb0a6c98d210e433e9f26574c9b7816db": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep10-paraiso-perdido-parte-1-ba84f516.webp",
+   "kb": 14,
    "origem": {
-    "nome": "LJ - T01 - EP14 - Corajosos e Ousados - Parte 1.jpg",
-    "size": 52989,
+    "nome": "LJ - T01 - EP10 - Paraíso Perdido - Parte 1.jpg",
+    "size": 37427,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s445ccd473a194318b3607bb7f2c0989b": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep13-planeta-arena-parte-2-daec8e0a.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!s0fca94c4a00443d0a13f94cc3b6bb9f1": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep11-paraiso-perdido-parte-2-3d1e81cb.webp",
+   "kb": 23,
    "origem": {
-    "nome": "LJ - T01 - EP13 - Planeta Arena - Parte 2.jpg",
-    "size": 42990,
+    "nome": "LJ - T01 - EP11 - Paraíso Perdido - Parte 2.jpg",
+    "size": 51005,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3882,21 +3864,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sba47fad89ac74b39a1a6bcc237b0a091": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep17-furia-parte-2-9ba24ce5.webp",
-   "kb": 26,
+  "2637080CF2FDD34B!s445ccd473a194318b3607bb7f2c0989b": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep13-planeta-arena-parte-2-daec8e0a.webp",
+   "kb": 17,
    "origem": {
-    "nome": "LJ - T01 - EP17 - Fúria - Parte 2.jpg",
-    "size": 61936,
+    "nome": "LJ - T01 - EP13 - Planeta Arena - Parte 2.jpg",
+    "size": 42990,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s28286d5b706049d7af4544bf43dc4493": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep16-furia-parte-1-fc99915a.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s3dc1ccd876af4240bb154bd25b180361": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep14-corajosos-e-ousados-parte-1-6f69fb1a.webp",
+   "kb": 22,
    "origem": {
-    "nome": "LJ - T01 - EP16 - Fúria - Parte 1.jpg",
-    "size": 53654,
+    "nome": "LJ - T01 - EP14 - Corajosos e Ousados - Parte 1.jpg",
+    "size": 52989,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3909,21 +3891,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc73f336973f2491c9ba1dffa325532be": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep20-um-cavaleiro-das-sombras-parte-1-c79d7a44.webp",
-   "kb": 26,
+  "2637080CF2FDD34B!s28286d5b706049d7af4544bf43dc4493": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep16-furia-parte-1-fc99915a.webp",
+   "kb": 24,
    "origem": {
-    "nome": "LJ - T01 - EP20 - Um Cavaleiro das Sombras - Parte 1.jpg",
-    "size": 57599,
+    "nome": "LJ - T01 - EP16 - Fúria - Parte 1.jpg",
+    "size": 53654,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s431a632216984b3098a6283f3feeb23b": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep19-lendas-parte-2-f5f8a2bf.webp",
-   "kb": 35,
+  "2637080CF2FDD34B!sba47fad89ac74b39a1a6bcc237b0a091": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep17-furia-parte-2-9ba24ce5.webp",
+   "kb": 26,
    "origem": {
-    "nome": "LJ - T01 - EP19 - Lendas - Parte 2.jpg",
-    "size": 80929,
+    "nome": "LJ - T01 - EP17 - Fúria - Parte 2.jpg",
+    "size": 61936,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3936,21 +3918,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s76c327399349469f90b5899393335baa": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep23-metamorfose-parte-2-492e720f.webp",
-   "kb": 16,
+  "2637080CF2FDD34B!s431a632216984b3098a6283f3feeb23b": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep19-lendas-parte-2-f5f8a2bf.webp",
+   "kb": 35,
    "origem": {
-    "nome": "LJ - T01 - EP23 - Metamorfose - Parte 2.jpg",
-    "size": 46709,
+    "nome": "LJ - T01 - EP19 - Lendas - Parte 2.jpg",
+    "size": 80929,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s6a1060789df846389713235cf46b84df": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep22-metamorfose-parte-1-1f5ecac2.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!sc73f336973f2491c9ba1dffa325532be": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep20-um-cavaleiro-das-sombras-parte-1-c79d7a44.webp",
+   "kb": 26,
    "origem": {
-    "nome": "LJ - T01 - EP22 - Metamorfose - Parte 1.jpg",
-    "size": 45418,
+    "nome": "LJ - T01 - EP20 - Um Cavaleiro das Sombras - Parte 1.jpg",
+    "size": 57599,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3963,21 +3945,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sbc484759cb464e52bd475499aa42aaff": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep26-nos-tempos-de-savage-parte-3-f3c3d6d1.webp",
-   "kb": 14,
+  "2637080CF2FDD34B!s6a1060789df846389713235cf46b84df": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep22-metamorfose-parte-1-1f5ecac2.webp",
+   "kb": 18,
    "origem": {
-    "nome": "LJ - T01 - EP26 - Nos Tempos de Savage - Parte 3.jpg",
-    "size": 33845,
+    "nome": "LJ - T01 - EP22 - Metamorfose - Parte 1.jpg",
+    "size": 45418,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s406bc644949e42efaed1d92baddeaf46": {
-   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep25-nos-tempos-de-savage-parte-2-9e546f2f.webp",
-   "kb": 18,
+  "2637080CF2FDD34B!s76c327399349469f90b5899393335baa": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep23-metamorfose-parte-2-492e720f.webp",
+   "kb": 16,
    "origem": {
-    "nome": "LJ - T01 - EP25 - Nos Tempos de Savage - Parte 2.jpg",
-    "size": 46773,
+    "nome": "LJ - T01 - EP23 - Metamorfose - Parte 2.jpg",
+    "size": 46709,
     "fonte": "onedrive-baixada"
    }
   },
@@ -3990,21 +3972,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!saf660a00796042f18dd57517523f301b": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep03-tabula-rasa-parte-1-9a8c0378.webp",
-   "kb": 13,
+  "2637080CF2FDD34B!s406bc644949e42efaed1d92baddeaf46": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep25-nos-tempos-de-savage-parte-2-9e546f2f.webp",
+   "kb": 18,
    "origem": {
-    "nome": "LJ - T02 - EP03 - Tabula Rasa - Parte 1.jpg",
-    "size": 36521,
+    "nome": "LJ - T01 - EP25 - Nos Tempos de Savage - Parte 2.jpg",
+    "size": 46773,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s6ee5b1f11674437fb2addc10481c5b50": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep02-crepusculo-parte-2-8dd3e763.webp",
-   "kb": 35,
+  "2637080CF2FDD34B!sbc484759cb464e52bd475499aa42aaff": {
+   "arquivo": "episodios/liga-da-justica-1-temporada/lj-t01-ep26-nos-tempos-de-savage-parte-3-f3c3d6d1.webp",
+   "kb": 14,
    "origem": {
-    "nome": "LJ - T02 - EP02 - Crepúsculo - Parte 2.jpg",
-    "size": 76722,
+    "nome": "LJ - T01 - EP26 - Nos Tempos de Savage - Parte 3.jpg",
+    "size": 33845,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4017,21 +3999,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s1f9c557f4943480cb80f59b27cbc9b45": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep06-apenas-um-sonho-parte-2-3a5f3ea7.webp",
-   "kb": 31,
+  "2637080CF2FDD34B!s6ee5b1f11674437fb2addc10481c5b50": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep02-crepusculo-parte-2-8dd3e763.webp",
+   "kb": 35,
    "origem": {
-    "nome": "LJ - T02 - EP06 - Apenas Um Sonho - Parte 2.jpg",
-    "size": 70407,
+    "nome": "LJ - T02 - EP02 - Crepúsculo - Parte 2.jpg",
+    "size": 76722,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc3698f0f12ee4e44bac55ab8e9b5d5d5": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep05-apenas-um-sonho-parte-1-7a414c65.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!saf660a00796042f18dd57517523f301b": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep03-tabula-rasa-parte-1-9a8c0378.webp",
+   "kb": 13,
    "origem": {
-    "nome": "LJ - T02 - EP05 - Apenas Um Sonho - Parte 1.jpg",
-    "size": 44640,
+    "nome": "LJ - T02 - EP03 - Tabula Rasa - Parte 1.jpg",
+    "size": 36521,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4044,21 +4026,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s0944d379f5324982b1d8acacb37065e8": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep09-coracoes-e-mentes-parte-1-f6fa4eb7.webp",
-   "kb": 9,
+  "2637080CF2FDD34B!sc3698f0f12ee4e44bac55ab8e9b5d5d5": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep05-apenas-um-sonho-parte-1-7a414c65.webp",
+   "kb": 17,
    "origem": {
-    "nome": "LJ - T02 - EP09 - Corações e Mentes - Parte 1.jpg",
-    "size": 26536,
+    "nome": "LJ - T02 - EP05 - Apenas Um Sonho - Parte 1.jpg",
+    "size": 44640,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s07d99f8d61e24df5a8a3cd687ff634bf": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep08-dama-de-honra-parte-2-69696c4f.webp",
-   "kb": 15,
+  "2637080CF2FDD34B!s1f9c557f4943480cb80f59b27cbc9b45": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep06-apenas-um-sonho-parte-2-3a5f3ea7.webp",
+   "kb": 31,
    "origem": {
-    "nome": "LJ - T02 - EP08 - Dama de Honra - Parte 2.jpg",
-    "size": 40307,
+    "nome": "LJ - T02 - EP06 - Apenas Um Sonho - Parte 2.jpg",
+    "size": 70407,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4071,21 +4053,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3af48c1f7f0847529d6ee5049a3b68ba": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep12-um-mundo-melhor-parte-2-a21d19d5.webp",
-   "kb": 23,
+  "2637080CF2FDD34B!s07d99f8d61e24df5a8a3cd687ff634bf": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep08-dama-de-honra-parte-2-69696c4f.webp",
+   "kb": 15,
    "origem": {
-    "nome": "LJ - T02 - EP12 - Um Mundo Melhor - Parte 2.jpg",
-    "size": 53052,
+    "nome": "LJ - T02 - EP08 - Dama de Honra - Parte 2.jpg",
+    "size": 40307,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s987e1e7ddb384c93ab71f6f3425fb979": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep11-um-mundo-melhor-parte-1-130e1656.webp",
-   "kb": 14,
+  "2637080CF2FDD34B!s0944d379f5324982b1d8acacb37065e8": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep09-coracoes-e-mentes-parte-1-f6fa4eb7.webp",
+   "kb": 9,
    "origem": {
-    "nome": "LJ - T02 - EP11 - Um Mundo Melhor - Parte 1.jpg",
-    "size": 33007,
+    "nome": "LJ - T02 - EP09 - Corações e Mentes - Parte 1.jpg",
+    "size": 26536,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4098,21 +4080,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5ceb5a536aa74c128950e8ab204b67c6": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep15-o-terror-no-alem-parte-1-6b517b9e.webp",
-   "kb": 31,
+  "2637080CF2FDD34B!s987e1e7ddb384c93ab71f6f3425fb979": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep11-um-mundo-melhor-parte-1-130e1656.webp",
+   "kb": 14,
    "origem": {
-    "nome": "LJ - T02 - EP15 - O Terror no Além - Parte 1.jpg",
-    "size": 69542,
+    "nome": "LJ - T02 - EP11 - Um Mundo Melhor - Parte 1.jpg",
+    "size": 33007,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s3bf7b28d9e6f45db826e696e55f976fe": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep14-eclipse-parte-2-45d2b28b.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!s3af48c1f7f0847529d6ee5049a3b68ba": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep12-um-mundo-melhor-parte-2-a21d19d5.webp",
+   "kb": 23,
    "origem": {
-    "nome": "LJ - T02 - EP14 - Eclipse - Parte 2.jpg",
-    "size": 45745,
+    "nome": "LJ - T02 - EP12 - Um Mundo Melhor - Parte 2.jpg",
+    "size": 53052,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4125,21 +4107,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sd543d38f718e41efac95d75c94629f8b": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep18-sociedade-secreta-parte-2-f0355bd3.webp",
-   "kb": 10,
+  "2637080CF2FDD34B!s3bf7b28d9e6f45db826e696e55f976fe": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep14-eclipse-parte-2-45d2b28b.webp",
+   "kb": 17,
    "origem": {
-    "nome": "LJ - T02 - EP18 - Sociedade Secreta - Parte 2.jpg",
-    "size": 28979,
+    "nome": "LJ - T02 - EP14 - Eclipse - Parte 2.jpg",
+    "size": 45745,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sb488e6cf54b7421f85dc23db361ba284": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep17-sociedade-secreta-parte-1-4f06cc26.webp",
-   "kb": 20,
+  "2637080CF2FDD34B!s5ceb5a536aa74c128950e8ab204b67c6": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep15-o-terror-no-alem-parte-1-6b517b9e.webp",
+   "kb": 31,
    "origem": {
-    "nome": "LJ - T02 - EP17 - Sociedade Secreta - Parte 1.jpg",
-    "size": 46702,
+    "nome": "LJ - T02 - EP15 - O Terror no Além - Parte 1.jpg",
+    "size": 69542,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4152,21 +4134,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s024c29c7ba0d4930bc900a4bb2edd32b": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep21-cartas-selvagens-parte-1-6808ee29.webp",
-   "kb": 23,
+  "2637080CF2FDD34B!sb488e6cf54b7421f85dc23db361ba284": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep17-sociedade-secreta-parte-1-4f06cc26.webp",
+   "kb": 20,
    "origem": {
-    "nome": "LJ - T02 - EP21 - Cartas Selvagens - Parte 1.jpg",
-    "size": 58662,
+    "nome": "LJ - T02 - EP17 - Sociedade Secreta - Parte 1.jpg",
+    "size": 46702,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sbe95a6ee7c334399a99a2efa2e48f6df": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep20-no-alem-parte-2-2940a4e7.webp",
-   "kb": 29,
+  "2637080CF2FDD34B!sd543d38f718e41efac95d75c94629f8b": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep18-sociedade-secreta-parte-2-f0355bd3.webp",
+   "kb": 10,
    "origem": {
-    "nome": "LJ - T02 - EP20 - No Além - Parte 2.jpg",
-    "size": 65061,
+    "nome": "LJ - T02 - EP18 - Sociedade Secreta - Parte 2.jpg",
+    "size": 28979,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4179,21 +4161,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!saed97ac8ec1b485e8d8483d1545db9fd": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep24-escrito-nas-estrelas-parte-1-ccc6c808.webp",
-   "kb": 20,
+  "2637080CF2FDD34B!sbe95a6ee7c334399a99a2efa2e48f6df": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep20-no-alem-parte-2-2940a4e7.webp",
+   "kb": 29,
    "origem": {
-    "nome": "LJ - T02 - EP24 - Escrito nas Estrelas - Parte 1.jpg",
-    "size": 48018,
+    "nome": "LJ - T02 - EP20 - No Além - Parte 2.jpg",
+    "size": 65061,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s82e21e82c74a432a8aed3cac6ebd1684": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep23-aconchego-e-diversao-f558a7d3.webp",
-   "kb": 38,
+  "2637080CF2FDD34B!s024c29c7ba0d4930bc900a4bb2edd32b": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep21-cartas-selvagens-parte-1-6808ee29.webp",
+   "kb": 23,
    "origem": {
-    "nome": "LJ - T02 - EP23 - Aconchego e Diversão.jpg",
-    "size": 80134,
+    "nome": "LJ - T02 - EP21 - Cartas Selvagens - Parte 1.jpg",
+    "size": 58662,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4206,21 +4188,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s60415abed7bc4f2897a536200557a811": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep01-iniciacao-dc8fa658.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s82e21e82c74a432a8aed3cac6ebd1684": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep23-aconchego-e-diversao-f558a7d3.webp",
+   "kb": 38,
    "origem": {
-    "nome": "LJSL - T01 - EP01 - Iniciação.jpg",
-    "size": 41189,
+    "nome": "LJ - T02 - EP23 - Aconchego e Diversão.jpg",
+    "size": 80134,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s546d053f2aaf45948e9244f4db133d4d": {
-   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep26-escrito-nas-estrelas-parte-3-99bd98e3.webp",
-   "kb": 9,
+  "2637080CF2FDD34B!saed97ac8ec1b485e8d8483d1545db9fd": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep24-escrito-nas-estrelas-parte-1-ccc6c808.webp",
+   "kb": 20,
    "origem": {
-    "nome": "LJ - T02 - EP26 - Escrito nas Estrelas - Parte 3.jpg",
-    "size": 24395,
+    "nome": "LJ - T02 - EP24 - Escrito nas Estrelas - Parte 1.jpg",
+    "size": 48018,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4233,21 +4215,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s48f4a59b10aa4f948c22bf528f5e278e": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep04-rapina-e-columba-a8e2dfa2.webp",
-   "kb": 31,
+  "2637080CF2FDD34B!s546d053f2aaf45948e9244f4db133d4d": {
+   "arquivo": "episodios/liga-da-justica-2-temporada/lj-t02-ep26-escrito-nas-estrelas-parte-3-99bd98e3.webp",
+   "kb": 9,
    "origem": {
-    "nome": "LJSL - T01 - EP04 - Rapina e Columba.jpg",
-    "size": 52884,
+    "nome": "LJ - T02 - EP26 - Escrito nas Estrelas - Parte 3.jpg",
+    "size": 24395,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s4422ba0c01024ae0b4319e1d812396bb": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep03-brincadeira-de-crianca-d2cf9915.webp",
-   "kb": 28,
+  "2637080CF2FDD34B!s60415abed7bc4f2897a536200557a811": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep01-iniciacao-dc8fa658.webp",
+   "kb": 24,
    "origem": {
-    "nome": "LJSL - T01 - EP03 - Brincadeira de Criança.jpg",
-    "size": 48228,
+    "nome": "LJSL - T01 - EP01 - Iniciação.jpg",
+    "size": 41189,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4260,21 +4242,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sf3c1bc83df3e49e4b65250698bbeda9b": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep07-a-maior-historia-jamais-contada-3dbac6ee.webp",
-   "kb": 31,
+  "2637080CF2FDD34B!s4422ba0c01024ae0b4319e1d812396bb": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep03-brincadeira-de-crianca-d2cf9915.webp",
+   "kb": 28,
    "origem": {
-    "nome": "LJSL - T01 - EP07 - A Maior História Jamais Contada.jpg",
-    "size": 53303,
+    "nome": "LJSL - T01 - EP03 - Brincadeira de Criança.jpg",
+    "size": 48228,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s6444ff1c10af4d949433ce2e4ce2a0e9": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep06-tenebrosa-simetria-3d2d9c6d.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!s48f4a59b10aa4f948c22bf528f5e278e": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep04-rapina-e-columba-a8e2dfa2.webp",
+   "kb": 31,
    "origem": {
-    "nome": "LJSL - T01 - EP06 - Tenebrosa Simetria.jpg",
-    "size": 31541,
+    "nome": "LJSL - T01 - EP04 - Rapina e Columba.jpg",
+    "size": 52884,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4287,21 +4269,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5509c556a1cd40e0b38eeb31eb0f01dc": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep10-coracao-negro-2b5312e1.webp",
-   "kb": 21,
+  "2637080CF2FDD34B!s6444ff1c10af4d949433ce2e4ce2a0e9": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep06-tenebrosa-simetria-3d2d9c6d.webp",
+   "kb": 17,
    "origem": {
-    "nome": "LJSL - T01 - EP10 - Coração Negro.jpg",
-    "size": 38389,
+    "nome": "LJSL - T01 - EP06 - Tenebrosa Simetria.jpg",
+    "size": 31541,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s7360cd6b381240f49e5c5caab967a326": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep09-ultimato-e9de1373.webp",
-   "kb": 26,
+  "2637080CF2FDD34B!sf3c1bc83df3e49e4b65250698bbeda9b": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep07-a-maior-historia-jamais-contada-3dbac6ee.webp",
+   "kb": 31,
    "origem": {
-    "nome": "LJSL - T01 - EP09 - Ultimato.jpg",
-    "size": 43823,
+    "nome": "LJSL - T01 - EP07 - A Maior História Jamais Contada.jpg",
+    "size": 53303,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4314,21 +4296,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5606010151064cf39dfca00ad4021ece": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep13-era-uma-vez-pelo-tempo-parte-2-fadf00c5.webp",
-   "kb": 42,
+  "2637080CF2FDD34B!s7360cd6b381240f49e5c5caab967a326": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep09-ultimato-e9de1373.webp",
+   "kb": 26,
    "origem": {
-    "nome": "LJSL - T01 - EP13 - Era Uma Vez Pelo Tempo - Parte 2.jpg",
-    "size": 69073,
+    "nome": "LJSL - T01 - EP09 - Ultimato.jpg",
+    "size": 43823,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s39426736acaa49c18a2c7a22a46116e0": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep12-era-uma-vez-pelo-tempo-parte-1-bae8db05.webp",
-   "kb": 25,
+  "2637080CF2FDD34B!s5509c556a1cd40e0b38eeb31eb0f01dc": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep10-coracao-negro-2b5312e1.webp",
+   "kb": 21,
    "origem": {
-    "nome": "LJSL - T01 - EP12 - Era Uma Vez Pelo Tempo - Parte 1.jpg",
-    "size": 44300,
+    "nome": "LJSL - T01 - EP10 - Coração Negro.jpg",
+    "size": 38389,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4341,21 +4323,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s548e5a54f0734c759dbd0bac004b1923": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep03-o-projeto-apocalypse-6f2c98d2.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!s39426736acaa49c18a2c7a22a46116e0": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep12-era-uma-vez-pelo-tempo-parte-1-bae8db05.webp",
+   "kb": 25,
    "origem": {
-    "nome": "LJSL - T02 - EP03 - O Projeto Apocalypse.jpg",
-    "size": 35992,
+    "nome": "LJSL - T01 - EP12 - Era Uma Vez Pelo Tempo - Parte 1.jpg",
+    "size": 44300,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s74aacdb594b246edafbd163edc3d64ad": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep02-lacos-que-prendem-890e2551.webp",
-   "kb": 24,
+  "2637080CF2FDD34B!s5606010151064cf39dfca00ad4021ece": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-1-temporada/ljsl-t01-ep13-era-uma-vez-pelo-tempo-parte-2-fadf00c5.webp",
+   "kb": 42,
    "origem": {
-    "nome": "LJSL - T02 - EP02 - Laços Que Prendem.jpg",
-    "size": 45304,
+    "nome": "LJSL - T01 - EP13 - Era Uma Vez Pelo Tempo - Parte 2.jpg",
+    "size": 69073,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4368,21 +4350,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s61884a64122641c38fc97059f781a97a": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep06-casais-a17ab60d.webp",
-   "kb": 20,
+  "2637080CF2FDD34B!s74aacdb594b246edafbd163edc3d64ad": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep02-lacos-que-prendem-890e2551.webp",
+   "kb": 24,
    "origem": {
-    "nome": "LJSL - T02 - EP06 - Casais.jpg",
-    "size": 35540,
+    "nome": "LJSL - T02 - EP02 - Laços Que Prendem.jpg",
+    "size": 45304,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s09fded3ce4bd425f96fc8e02c2f383e3": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep05-o-equilibrio-316f05c6.webp",
-   "kb": 26,
+  "2637080CF2FDD34B!s548e5a54f0734c759dbd0bac004b1923": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep03-o-projeto-apocalypse-6f2c98d2.webp",
+   "kb": 19,
    "origem": {
-    "nome": "LJSL - T02 - EP05 - O Equilíbrio.jpg",
-    "size": 46424,
+    "nome": "LJSL - T02 - EP03 - O Projeto Apocalypse.jpg",
+    "size": 35992,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4395,21 +4377,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc68c2ea644244c07a273e2f2ed83d53c": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep09-disputa-de-poder-3d1b4bf1.webp",
-   "kb": 21,
+  "2637080CF2FDD34B!s09fded3ce4bd425f96fc8e02c2f383e3": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep05-o-equilibrio-316f05c6.webp",
+   "kb": 26,
    "origem": {
-    "nome": "LJSL - T02 - EP09 - Disputa de Poder.jpg",
-    "size": 43442,
+    "nome": "LJSL - T02 - EP05 - O Equilíbrio.jpg",
+    "size": 46424,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s8bef3066867742deb36ee7a445fe11d8": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep08-luar-de-cacada-691fbd85.webp",
-   "kb": 19,
+  "2637080CF2FDD34B!s61884a64122641c38fc97059f781a97a": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep06-casais-a17ab60d.webp",
+   "kb": 20,
    "origem": {
-    "nome": "LJSL - T02 - EP08 - Luar de Caçada.jpg",
-    "size": 36021,
+    "nome": "LJSL - T02 - EP06 - Casais.jpg",
+    "size": 35540,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4422,21 +4404,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s470038ee57854af2bc79bd469acd9d1f": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep12-divididos-caimos-1669f6da.webp",
-   "kb": 22,
+  "2637080CF2FDD34B!s8bef3066867742deb36ee7a445fe11d8": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep08-luar-de-cacada-691fbd85.webp",
+   "kb": 19,
    "origem": {
-    "nome": "LJSL - T02 - EP12 - Divididos Caímos.jpg",
-    "size": 41932,
+    "nome": "LJSL - T02 - EP08 - Luar de Caçada.jpg",
+    "size": 36021,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s60a2125e016f405082353c6891614d88": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep11-panico-nos-ceus-6e73e9f7.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!sc68c2ea644244c07a273e2f2ed83d53c": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep09-disputa-de-poder-3d1b4bf1.webp",
+   "kb": 21,
    "origem": {
-    "nome": "LJSL - T02 - EP11 - Pânico Nos Céus.jpg",
-    "size": 29818,
+    "nome": "LJSL - T02 - EP09 - Disputa de Poder.jpg",
+    "size": 43442,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4449,21 +4431,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s264a7998fabb4d6aa2cdd7831cf8ff5a": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep02-a-sombra-do-gaviao-8ed7f91d.webp",
-   "kb": 25,
+  "2637080CF2FDD34B!s60a2125e016f405082353c6891614d88": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep11-panico-nos-ceus-6e73e9f7.webp",
+   "kb": 17,
    "origem": {
-    "nome": "LJSL - T03 - EP02 - A Sombra do Gavião.jpg",
-    "size": 43366,
+    "nome": "LJSL - T02 - EP11 - Pânico Nos Céus.jpg",
+    "size": 29818,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s08c56692bf9d4fd394e9821710bf46f4": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep01-eu-sou-a-legiao-94da26b2.webp",
-   "kb": 12,
+  "2637080CF2FDD34B!s470038ee57854af2bc79bd469acd9d1f": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-2-temporada/ljsl-t02-ep12-divididos-caimos-1669f6da.webp",
+   "kb": 22,
    "origem": {
-    "nome": "LJSL - T03 - EP01 - Eu Sou a Legião.jpg",
-    "size": 23853,
+    "nome": "LJSL - T02 - EP12 - Divididos Caímos.jpg",
+    "size": 41932,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4476,21 +4458,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc66bc43a31374fa0ab77bd72517dfb62": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep05-pompa-e-circunstancia-ef2d1fea.webp",
-   "kb": 28,
+  "2637080CF2FDD34B!s08c56692bf9d4fd394e9821710bf46f4": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep01-eu-sou-a-legiao-94da26b2.webp",
+   "kb": 12,
    "origem": {
-    "nome": "LJSL - T03 - EP05 - Pompa e Circunstância.jpg",
-    "size": 50454,
+    "nome": "LJSL - T03 - EP01 - Eu Sou a Legião.jpg",
+    "size": 23853,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sdc80f887aab64cb5a856b3a39724bac0": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep04-em-outras-terras-674b77b2.webp",
-   "kb": 23,
+  "2637080CF2FDD34B!s264a7998fabb4d6aa2cdd7831cf8ff5a": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep02-a-sombra-do-gaviao-8ed7f91d.webp",
+   "kb": 25,
    "origem": {
-    "nome": "LJSL - T03 - EP04 - Em Outras Terras.jpg",
-    "size": 40299,
+    "nome": "LJSL - T03 - EP02 - A Sombra do Gavião.jpg",
+    "size": 43366,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4503,21 +4485,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sc9697c2e608840eea8055a6684162f36": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep08-o-grande-roubo-do-cerebro-915e66e9.webp",
-   "kb": 37,
+  "2637080CF2FDD34B!sdc80f887aab64cb5a856b3a39724bac0": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep04-em-outras-terras-674b77b2.webp",
+   "kb": 23,
    "origem": {
-    "nome": "LJSL - T03 - EP08 - O Grande Roubo do Cérebro.jpg",
-    "size": 59768,
+    "nome": "LJSL - T03 - EP04 - Em Outras Terras.jpg",
+    "size": 40299,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sfa43a53eebe2443e95ba8d99a1ca5b5b": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep07-ato-patriotico-1ed68f65.webp",
-   "kb": 29,
+  "2637080CF2FDD34B!sc66bc43a31374fa0ab77bd72517dfb62": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep05-pompa-e-circunstancia-ef2d1fea.webp",
+   "kb": 28,
    "origem": {
-    "nome": "LJSL - T03 - EP07 - Ato Patriótico.jpg",
-    "size": 50001,
+    "nome": "LJSL - T03 - EP05 - Pompa e Circunstância.jpg",
+    "size": 50454,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4530,21 +4512,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!sb57430c8fefb42bb81cf4c7032a34555": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep11-historia-antiga-125eb60f.webp",
-   "kb": 22,
+  "2637080CF2FDD34B!sfa43a53eebe2443e95ba8d99a1ca5b5b": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep07-ato-patriotico-1ed68f65.webp",
+   "kb": 29,
    "origem": {
-    "nome": "LJSL - T03 - EP11 - História Antiga.jpg",
-    "size": 39716,
+    "nome": "LJSL - T03 - EP07 - Ato Patriótico.jpg",
+    "size": 50001,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s45df596bae1441ccad21efe8be7e61ef": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep10-longe-de-casa-a920e41c.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!sc9697c2e608840eea8055a6684162f36": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep08-o-grande-roubo-do-cerebro-915e66e9.webp",
+   "kb": 37,
    "origem": {
-    "nome": "LJSL - T03 - EP10 - Longe de Casa.jpg",
-    "size": 33281,
+    "nome": "LJSL - T03 - EP08 - O Grande Roubo do Cérebro.jpg",
+    "size": 59768,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4557,21 +4539,21 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s5e899b106ad24bd7811b63cec4425b72": {
-   "arquivo": "episodios/batman-a-mascara-do-fantasma/batman-a-mascara-do-fantasma-5ff73078.webp",
-   "kb": 15,
+  "2637080CF2FDD34B!s45df596bae1441ccad21efe8be7e61ef": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep10-longe-de-casa-a920e41c.webp",
+   "kb": 17,
    "origem": {
-    "nome": "Batman - A Máscara do Fantasma.jpg",
-    "size": 32677,
+    "nome": "LJSL - T03 - EP10 - Longe de Casa.jpg",
+    "size": 33281,
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!scb2fbf3b4dcd49b2aee1a991f3bd1f19": {
-   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep13-destruidor-28b7c2c1.webp",
-   "kb": 33,
+  "2637080CF2FDD34B!sb57430c8fefb42bb81cf4c7032a34555": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep11-historia-antiga-125eb60f.webp",
+   "kb": 22,
    "origem": {
-    "nome": "LJSL - T03 - EP13 - Destruidor.jpg",
-    "size": 56010,
+    "nome": "LJSL - T03 - EP11 - História Antiga.jpg",
+    "size": 39716,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4584,12 +4566,30 @@
     "fonte": "onedrive-baixada"
    }
   },
-  "2637080CF2FDD34B!s8cb41100e0534591b0d84e13b995cb3b": {
-   "arquivo": "episodios/batman-o-misterio-da-mulher-morcego/batman-o-misterio-da-mulher-morcego-10b67327.webp",
-   "kb": 11,
+  "2637080CF2FDD34B!scb2fbf3b4dcd49b2aee1a991f3bd1f19": {
+   "arquivo": "episodios/liga-da-justica-sem-limites-3-temporada/ljsl-t03-ep13-destruidor-28b7c2c1.webp",
+   "kb": 33,
    "origem": {
-    "nome": "Batman - O Mistério da Mulher Morcego.jpg",
-    "size": 23656,
+    "nome": "LJSL - T03 - EP13 - Destruidor.jpg",
+    "size": 56010,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!s5e899b106ad24bd7811b63cec4425b72": {
+   "arquivo": "episodios/batman-a-mascara-do-fantasma/batman-a-mascara-do-fantasma-5ff73078.webp",
+   "kb": 15,
+   "origem": {
+    "nome": "Batman - A Máscara do Fantasma.jpg",
+    "size": 32677,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!sba9ef67196724aa695344d3ad47091f2": {
+   "arquivo": "episodios/batman-e-mr-freeze-abaixo-de-zero/batman-e-mr-freeze-abaixo-de-zero-bb98aab8.webp",
+   "kb": 13,
+   "origem": {
+    "nome": "Batman e Mr. Freeze - Abaixo de Zero.jpg",
+    "size": 27862,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4599,6 +4599,33 @@
    "origem": {
     "nome": "Batman do Futuro - O Retorno do Coringa.jpg",
     "size": 32931,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!s8cb41100e0534591b0d84e13b995cb3b": {
+   "arquivo": "episodios/batman-o-misterio-da-mulher-morcego/batman-o-misterio-da-mulher-morcego-10b67327.webp",
+   "kb": 11,
+   "origem": {
+    "nome": "Batman - O Mistério da Mulher Morcego.jpg",
+    "size": 23656,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!sad0c942a3d1c43b3acf82cb45bc82430": {
+   "arquivo": "episodios/batman-e-arlequina-pancadas-e-risadas/batman-e-arlequina-pancadas-e-risadas-6663322e.webp",
+   "kb": 11,
+   "origem": {
+    "nome": "Batman e Arlequina - Pancadas e Risadas.jpg",
+    "size": 22780,
+    "fonte": "onedrive-baixada"
+   }
+  },
+  "2637080CF2FDD34B!sccf3e0f46ba848318c096a9e9dcb68f0": {
+   "arquivo": "episodios/liga-da-justica-vs-os-cinco-fatais/liga-da-justica-vs-os-cinco-fatais-db894570.webp",
+   "kb": 17,
+   "origem": {
+    "nome": "Liga da Justiça vs Os Cinco Fatais.jpg",
+    "size": 34103,
     "fonte": "onedrive-baixada"
    }
   },
@@ -4746,6 +4773,105 @@
     "fonte": "torrent"
    }
   },
+  "2637080CF2FDD34B!sc3ca1381855e4825bc08d55ea3216aa6": {
+   "arquivo": "episodios/o-espectro/o-espectro-cc397484.webp",
+   "kb": 12,
+   "origem": {
+    "nome": "O Espectro.jpg",
+    "size": 24101,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!sc84f550141b441afa4273d2fd068d6b8": {
+   "arquivo": "episodios/jonah-hex/jonah-hex-1091943e.webp",
+   "kb": 22,
+   "origem": {
+    "nome": "Jonah Hex.jpg",
+    "size": 47743,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!s592ef7714d09480e92e3205c8bf0360a": {
+   "arquivo": "episodios/arqueiro-verde/arqueiro-verde-4cc23b8c.webp",
+   "kb": 16,
+   "origem": {
+    "nome": "Arqueiro Verde.jpg",
+    "size": 38241,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!sbd1ec3073fd142a8a397289c7f6cf062": {
+   "arquivo": "episodios/superman-e-shazam-o-retorno-do-adao-negro/superman-e-shazam-o-retorno-do-adao-negro-866d8526.webp",
+   "kb": 26,
+   "origem": {
+    "nome": "Superman e Shazam! O Retorno do Adão Negro.jpg",
+    "size": 47716,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!s6a3ac3bd10d34c6ea9aa57690bdb9aea": {
+   "arquivo": "episodios/mulher-gato/mulher-gato-f812ec3f.webp",
+   "kb": 6,
+   "origem": {
+    "nome": "Mulher-Gato.jpg",
+    "size": 12962,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!s20f1a9939d6d46b9a55952567c061f11": {
+   "arquivo": "episodios/sargento-rock/sargento-rock-3d8b4d94.webp",
+   "kb": 7,
+   "origem": {
+    "nome": "Sargento Rock.jpg",
+    "size": 19103,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!s4cd653df29864ca584bb17e55a089e46": {
+   "arquivo": "episodios/morte/morte-9120aad3.webp",
+   "kb": 4,
+   "origem": {
+    "nome": "Morte.jpg",
+    "size": 12144,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!sfb11b8bee0b74988a6112f8d4ff90de1": {
+   "arquivo": "episodios/adam-strange/adam-strange-31677ae6.webp",
+   "kb": 15,
+   "origem": {
+    "nome": "Adam Strange.jpg",
+    "size": 34814,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!se771d99b67724912826280f3abfa2bd2": {
+   "arquivo": "episodios/o-vingador-fantasma/o-vingador-fantasma-7e3486ed.webp",
+   "kb": 8,
+   "origem": {
+    "nome": "O Vingador Fantasma.jpg",
+    "size": 21504,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!sef894f342db0414bb98b89e3831678c6": {
+   "arquivo": "episodios/batman-morte-em-familia/batman-morte-em-familia-36bd68e7.webp",
+   "kb": 6,
+   "origem": {
+    "nome": "Batman - Morte em Família.jpg",
+    "size": 17080,
+    "fonte": "onedrive-local"
+   }
+  },
+  "2637080CF2FDD34B!s7b2fc978a5da47879a54f3c0b5eb055d": {
+   "arquivo": "episodios/os-perdedores/os-perdedores-ebccae90.webp",
+   "kb": 41,
+   "origem": {
+    "nome": "Os Perdedores.jpg",
+    "size": 71206,
+    "fonte": "onedrive-local"
+   }
+  },
   "2637080CF2FDD34B!sf0764690857a45018676dcb7b630fb59": {
    "arquivo": "episodios/constantine-1-temporada/jc-t01-ep01-non-est-asylum-cb68f909.webp",
    "kb": 9,
@@ -4863,12 +4989,12 @@
     "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!sba9ef67196724aa695344d3ad47091f2": {
-   "arquivo": "episodios/batman-e-mr-freeze-abaixo-de-zero/batman-e-mr-freeze-abaixo-de-zero-bb98aab8.webp",
-   "kb": 13,
+  "2637080CF2FDD34B!s22739324c05d4576be3ed91a55653579": {
+   "arquivo": "episodios/dc-s-legends-of-tomorrow-1-temporada/la-t01-ep01-piloto-parte-1-52aaee76.webp",
+   "kb": 9,
    "origem": {
-    "nome": "Batman e Mr. Freeze - Abaixo de Zero.jpg",
-    "size": 27862,
+    "nome": "LA - T01 - EP01 - Piloto, Parte 1.jpg",
+    "size": 12529,
     "fonte": "onedrive-baixada"
    }
   },
@@ -7572,31 +7698,31 @@
     "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!sccf3e0f46ba848318c096a9e9dcb68f0": {
-   "arquivo": "episodios/liga-da-justica-vs-os-cinco-fatais/liga-da-justica-vs-os-cinco-fatais-db894570.webp",
-   "kb": 17,
+  "2637080CF2FDD34B!sca0da5fc0088420db3e889a1df284e2d": {
+   "arquivo": "episodios/constantine-a-casa-dos-misterios/constantine-a-casa-dos-misterios-192318d8.webp",
+   "kb": 16,
    "origem": {
-    "nome": "Liga da Justiça vs Os Cinco Fatais.jpg",
-    "size": 34103,
-    "fonte": "onedrive-baixada"
+    "nome": "Constantine - A Casa dos Mistérios.jpg",
+    "size": 37491,
+    "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!sad0c942a3d1c43b3acf82cb45bc82430": {
-   "arquivo": "episodios/batman-e-arlequina-pancadas-e-risadas/batman-e-arlequina-pancadas-e-risadas-6663322e.webp",
-   "kb": 11,
+  "2637080CF2FDD34B!sde1bd42206c742198def87ae9cb20b6c": {
+   "arquivo": "episodios/besouro-azul/besouro-azul-ff1fb8ee.webp",
+   "kb": 26,
    "origem": {
-    "nome": "Batman e Arlequina - Pancadas e Risadas.jpg",
-    "size": 22780,
-    "fonte": "onedrive-baixada"
+    "nome": "Besouro Azul.jpg",
+    "size": 58196,
+    "fonte": "onedrive-local"
    }
   },
-  "2637080CF2FDD34B!s22739324c05d4576be3ed91a55653579": {
-   "arquivo": "episodios/dc-s-legends-of-tomorrow-1-temporada/la-t01-ep01-piloto-parte-1-52aaee76.webp",
-   "kb": 9,
+  "2637080CF2FDD34B!s37659dd565ad49c587f8d858cbba4116": {
+   "arquivo": "episodios/kamandi-o-ultimo-garoto-da-terra/kamandi-o-ultimo-garoto-da-terra-0317c33e.webp",
+   "kb": 24,
    "origem": {
-    "nome": "LA - T01 - EP01 - Piloto, Parte 1.jpg",
-    "size": 12529,
-    "fonte": "onedrive-baixada"
+    "nome": "Kamandi - O Último Garoto da Terra.jpg",
+    "size": 50199,
+    "fonte": "onedrive-local"
    }
   }
  }
